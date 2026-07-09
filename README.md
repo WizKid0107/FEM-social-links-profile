@@ -1,19 +1,79 @@
-# Using the Figma design file
+# Frontend Mentor - Social links profile solution
 
-Using this design file will help you practice building projects in the same way professionals do. Seeing the details in the design will help you improve your accuracy and build projects faster.
+This is my solution to the [Social links profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ).
 
-[Figma](https://www.figma.com/) is an extremely popular design tool with a generous free tier and support for both Windows and Mac computers.
+## Overview
 
-To get started with Figma, [download the correct app for your operating system](https://www.figma.com/downloads/). You can then open the app and open the `.fig` design file by dragging it over the app or using the "import" button.
+### The challenge
 
-If you're going to use the Desktop App, you don't need to download the Font Installer from the downloads page. But if you're planning on using the Figma web app you should download and install it to ensure the fonts show up correctly.
+Users should be able to:
 
-If you haven't used Figma before, we recommend reading our "[Figma for developers: How to work with a design file](https://www.frontendmentor.io/articles/figma-for-developers-how-to-work-with-a-design-file-m6CZKZ1rC1)" article. 
+- See hover and focus states for all interactive elements on the page
 
----
+### Screenshot
 
-**⚠️ IMPORTANT ⚠️: Please be sure not to share our design files with anyone else. We include `.gitignore` files in the starter code download to help prevent you from accidentally uploading it to GitHub. Another easy way to prevent this is to keep the design file separate from your codebase.**
+![](assets/images/FEM-Social-links.png)
 
----
+### Links
 
-We hope you enjoy the challenge! 🙂
+- Solution URL: [Add your solution URL here]
+- Live Site URL: [Add your live site URL here]
+
+## My process
+
+### Built with
+
+- Semantic HTML5 markup
+- CSS custom properties
+- Flexbox
+- Mobile-first workflow
+
+### What I learned
+
+This project helped me understand semantic HTML better. I originally used a heading for the location because it came after the `h1`, but I learned that headings should introduce new sections. Since the location is just information about Jessica, a paragraph made more sense.
+
+```html
+<h1>Jessica Randall</h1>
+<p>London, United Kingdom</p>
+````
+
+I also learned more about how parent and child elements work in CSS. The social links are inside a `ul`, and giving the list `width: 100%` allowed the links inside it to fill the available space correctly.
+
+```css
+.social-links {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+```
+
+Another important thing I learned was that anchor tags are inline by default. To make the links behave more like buttons, I used `display: block`.
+
+```css
+a {
+  display: block;
+}
+```
+
+### Continued development
+
+I want to keep improving my understanding of responsive layouts, especially when to use fixed sizes, `width: 100%`, `max-width`, and when the parent element should control the layout.
+
+I also want to keep practicing semantic HTML so I can choose elements based on meaning instead of appearance.
+
+### Useful resources
+
+* [MDN Web Docs](https://developer.mozilla.org/) - Helpful for checking HTML and CSS concepts.
+* [Frontend Mentor](https://www.frontendmentor.io/) - Great for practicing layouts and building real projects.
+
+### AI Collaboration
+
+I used ChatGPT during this project to help review my HTML and CSS, understand semantic HTML choices, and debug layout issues.
+
+The most helpful part was using AI as a mentor instead of just asking for answers. I used it to understand why certain choices worked, like changing the location from a heading to a paragraph, using a list for the social links, and fixing the button layout by understanding how parent and child widths work.
+
+## Author
+
+* Frontend Mentor - [@Wizkid0107](https://www.frontendmentor.io/profile/WizKid0107)
+
