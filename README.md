@@ -16,8 +16,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add your solution URL here]
-- Live Site URL: [Add your live site URL here]
+- Solution URL: [https://www.frontendmentor.io/solutions/social-links-profile-using-semantic-html-and-flexbox-v-R5sLrc-9]
+- Live Site URL: [https://wizkid0107.github.io/FEM-social-links-profile/]
 
 ## My process
 
